@@ -1,0 +1,13 @@
+﻿orderNumber,customerName,customerEmail,productName,productCategory,amountTRY,orderDate,shipDate,deliveryDate,status,carrier,trackingNumber
+FS-24101,Mehmet Kaya,mehmet.kaya@example.com,Kairo Edu 14 (lt-006),Laptop,32499.00,2026-11-21,2026-11-22,2026-11-25,Teslim Edildi,Yurtiçi Kargo,YK7700101
+FS-24102,Zeynep Arslan,zeynep.arslan@example.com,Kairo Pro 16 (lt-011),Laptop,58999.00,2026-11-20,2026-11-21,2026-11-24,Teslim Edildi,Aras Kargo,AR8800102
+FS-24103,Can Demir,can.demir@example.com,Pulse 12 (ph-007),Telefon,27999.00,2026-10-10,2026-10-11,2026-10-14,Teslim Edildi,MNG Kargo,MN9900103
+FS-24104,Elif Şahin,elif.sahin@example.com,Nordis Tower X (ds-004),Masaüstü,46500.00,2026-11-26,2026-11-27,2026-11-29,Teslim Edildi,Yurtiçi Kargo,YK7700104
+FS-24105,Burak Öztürk,burak.ozturk@example.com,Vela Air 13 (lt-003),Laptop,38750.00,2026-11-14,2026-11-16,,Kargoda,Aras Kargo,AR8800105
+FS-24106,Selin Aydın,selin.aydin@example.com,Lumo A5 (ph-002),Telefon,14999.00,2026-11-28,2026-11-29,,Kargoda,MNG Kargo,MN9900106
+FS-24107,Kerem Yıldız,kerem.yildiz@example.com,Kairo Edu 14 (lt-006),Laptop,31999.00,2025-06-02,2025-06-03,2025-06-05,Teslim Edildi,Yurtiçi Kargo,YK7700107
+FS-24108,Deniz Koç,deniz.koc@example.com,Pulse 12 Pro (ph-008),Telefon,52999.00,2024-05-10,2024-05-11,2024-05-14,Teslim Edildi,Aras Kargo,AR8800108
+FS-24109,Hakan Çelik,hakan.celik@example.com,Nordis Mini (ds-002),Masaüstü,41999.00,2026-11-25,,,İptal Edildi,,
+FS-24110,Gizem Polat,gizem.polat@example.com,Lumo A5 (ph-002),Telefon,14999.00,2026-11-29,,,Hazırlanıyor,,
+FS-24111,Ayşe Yılmaz,ayse.yilmaz@example.com,Pulse 12 (ph-007),Telefon,27999.00,2026-11-24,2026-11-25,2026-11-27,Teslim Edildi,Yurtiçi Kargo,YK7700111
+100245,Onur Erdem,onur.erdem@example.com,Kairo Pro 16 (lt-011),Laptop,58999.00,2026-11-03,2026-11-04,2026-11-06,Teslim Edildi,MNG Kargo,MN9900245
